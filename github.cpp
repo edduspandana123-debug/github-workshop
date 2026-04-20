@@ -2,10 +2,10 @@
 using namespace std;
 int main(){
     int factorial=1;
-    int n;
+    int num;
     cout<<"enter a number";
     cin>>n;
-    for(int i=1;i<=n;i++)
+    for(int i=1;i<=num;i++)
     {
         factorial=factorial*i;
 
